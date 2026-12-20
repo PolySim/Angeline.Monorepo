@@ -6,7 +6,6 @@ export const config = {
     process.env.NEXT_PUBLIC_UMAMI_SCRIPT_URL ||
     "https://cloud.umami.is/script.js",
   UMAMI_WEBSITE_ID: process.env.NEXT_PUBLIC_UMAMI_WEBSITE_ID,
-  BREVO_API_KEY: process.env.BREVO_API_KEY as string,
   CLERK_SECRET_KEY: process.env.CLERK_SECRET_KEY as string,
   CLERK_PUBLISHABLE_KEY: process.env
     .NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY as string,

@@ -1,4 +1,4 @@
-FROM node:20-alpine AS base
+FROM node:24.24.0-alpine AS base
 # Même version que packageManager dans le package.json racine.
 RUN npm install -g pnpm@9.0.0
 
